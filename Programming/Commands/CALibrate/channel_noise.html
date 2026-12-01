@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>:CALibrate:CHANnel{1}{A|B|C|D}:NOISe?</title>
+<link rel="stylesheet" href="../../../styles/styles.css" />
+</head>
+<body>
+<h1>:CALibrate:CHANnel{1}{A|B|C|D}:NOISe?</h1>
+<p class="breadcrumb"><a href="../../../index.html">Home</a> &rsaquo; <a href="../../../Programming/Commands/a_introduction.html">Command Reference</a> &rsaquo; CALibrate Subsystem</p>
+<h2>Query Syntax</h2>
+<pre>:CALibrate:CHANnel{1}{A|B|C|D}:NOISe?</pre>
+<h2>Description</h2>
+<p>Returns the channel's RMS noise for the current bandwidth, filter, and wavelength selection. The noise was measured during the most recent channel calibration or dark calibration.</p>
+<h2>Return Value</h2>
+<table class="return-table"><tr><td>Return Type</td><td>ASCII float (W)</td></tr><tr><td>Typical Return Value</td><td><code>2.12E-5</code></td></tr></table>
+<h2>Programming Example</h2>
+<pre>:CALibrate:CHANnel1A:NOISe?
+:CALibrate:CHANnel1B:NOISe?
+:CALibrate:CHANnel1C:NOISe?
+:CALibrate:CHANnel1D:NOISe?</pre>
+<h2>More Information</h2><ul>
+<li><a href="../../../index.html">Home</a></li>
+<li><a href="../../../Programming/a_introduction.html">Programming Introduction</a></li>
+<li><a href="a_introduction.html">CALibrate Subsystem</a></li>
+</ul>
+<p class="nav"><a href="../../../Programming/Commands/a_introduction.html">&larr; Back to Command Reference</a></p>
+</body>
+</html>
